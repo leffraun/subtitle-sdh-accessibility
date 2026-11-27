@@ -1,4 +1,9 @@
-## Contents
+# Subtitle and SDH Accessibility Project 
+## Objective
+> This research investigates the accessibility and usability of subtitles and Subtitles for the Deaf and Hard of
+Hearing (SDH) features on selected streaming platforms.
+## Methodology
+## Project Structure
 
 ```
 subtitle-sdh-accessibility/
@@ -27,3 +32,12 @@ subtitle-sdh-accessibility/
     └── ethics_and_consent.md
 
 ```
+
+## Dataset
+## Run It
+## Demo
+## Conclusion
+## Limitations
+## What's next
+## Author
+## References
