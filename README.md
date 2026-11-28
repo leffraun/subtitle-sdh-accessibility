@@ -12,6 +12,7 @@ subtitle-sdh-accessibility/
 │
 ├── research/
 │   ├── research_log.md
+    ├── research_interests.md
 │   ├── research_questions.md
 │   ├── literature_review.md
 │   └── methodology.md
