@@ -42,3 +42,4 @@ subtitle-sdh-accessibility/
 ## What's next
 ## Author
 ## References
+> [w3c - captions/subtitles](https://www.w3.org/WAI/media/av/captions/?utm_source=chatgpt.com)
