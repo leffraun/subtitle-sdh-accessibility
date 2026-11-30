@@ -43,4 +43,5 @@ subtitle-sdh-accessibility/
 ## Author
 ## References
 -  [w3c - captions/subtitles](https://www.w3.org/WAI/media/av/captions/?utm_source=chatgpt.com)
--  [Agirre-Miguelez et al. (2023), Monitoring Language Diversity and Accessibility of Streaming Platforms in Europe.](https://addi.ehu.es/bitstream/handle/10810/66294/Monitoring%20language%20web-1.pdf?sequence=1&utm_source=chatgpt.com)
+-  [K. Agirre-Miguelez et al., "Monitoring Language Diversity and Accessibility of Streaming Platforms in Europe," Greens/EFA, Dec. 2023.
+](https://www.dianariba.com/wp-content/uploads/2024/02/Monitoring20languages_20240125-comprimido.pdf)
